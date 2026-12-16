@@ -1,7 +1,7 @@
 const slides = [
-  { title: 'We create<br><em>impactful campaigns</em>', description: 'Strategic advertising, creative communication and media solutions for stronger brands.', image: 'images/hero-workspace.jpg', alt: 'Creative workspace and advertising concept' },
-  { title: 'Make your brand<br><em>stand out</em>', description: 'Clear brand stories and thoughtful creative ideas for meaningful connections.', image: 'images/outdoor-advertising.jpg', alt: 'Outdoor advertising concept' },
-  { title: 'Ideas across<br><em>every medium</em>', description: 'Explore print, outdoor and audio-visual campaign possibilities.', image: 'images/video-campaign.jpg', alt: 'Audio visual campaign production' }
+  { title: 'We create<br><em>impactful campaigns</em>', description: 'Strategic advertising, creative communication and media solutions for stronger brands.', image: 'hero-workspace.jpg', alt: 'Creative workspace and advertising concept' },
+  { title: 'Make your brand<br><em>stand out</em>', description: 'Clear brand stories and thoughtful creative ideas for meaningful connections.', image: 'outdoor-advertising.jpg', alt: 'Outdoor advertising concept' },
+  { title: 'Ideas across<br><em>every medium</em>', description: 'Explore print, outdoor and audio-visual campaign possibilities.', image: 'video-campaign.jpg', alt: 'Audio visual campaign production' }
 ];
 let currentSlide = 0;
 const title = document.querySelector('#hero-title');
@@ -34,5 +34,5 @@ document.querySelector('#contact-form').addEventListener('submit', event => {
   const data = new FormData(event.currentTarget);
   const subject = encodeURIComponent('Website enquiry from ' + data.get('name'));
   const body = encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\nPhone: ${data.get('phone') || 'Not provided'}\n\nMessage:\n${data.get('message')}`);
-  window.location.href = `mailto:YOUR-EMAIL@example.com?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:exposition.consultants@gmail.com?subject=${subject}&body=${body}`;
 });
